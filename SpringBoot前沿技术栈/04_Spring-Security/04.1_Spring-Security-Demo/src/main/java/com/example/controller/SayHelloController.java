@@ -2,6 +2,7 @@ package com.example.controller;
 
 import org.springframework.security.crypto.bcrypt.BCrypt;
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
+import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
@@ -12,6 +13,12 @@ import org.springframework.web.bind.annotation.RestController;
  */
 @RestController
 public class SayHelloController {
+
+    // 默认登录成功后跳转的路径
+    @GetMapping("/")
+    public String index() {
+        return "登录成功！这是首页的输出路径。";
+    }
 
 	@RequestMapping("/sayHello")
 	public String hello() {
