@@ -71,7 +71,7 @@ public class 方法运算符 {
 		byte b = 5;
 		b = (byte) (b + 5); // b是byte类型，5是int类型，编译器在执行语法是不通过，所以要在前面加一个强制转换符byte
 		System.out.println(b);
-		b += 5;             // 等同于b=byte(b+5)
+		b += 5;             // 等同于 b=byte(b+5)
 		System.out.println(b);
 		/*b = b + (byte) 5;这种写法编译器不兼容不合法
 		System.out.println(b);*/
